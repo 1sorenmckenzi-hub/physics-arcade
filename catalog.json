@@ -1,6 +1,46 @@
 {
-  "games": [
-    {"slug": "gravity-slingshot", "title": "Gravity Slingshot", "tagline": "Bend your rocket's path around planets, moons, black holes and twin suns using real gravity.", "category": "Gravity & Orbits", "tags": ["space", "black hole", "orbit", "inverse square", "puzzle"], "file": "gravity-slingshot.html", "thumb": "gs_card.jpg", "product_id": "fHhbDvBlIRMWl_qJ6foxtQ==", "buy": "https://sorenmckenzie3.gumroad.com/l/gravity-slingshot", "price": "$9", "free": "World 1 + Daily Orbit free", "date": "2026-11-30"}
-  ],
-  "next": null
+ "games": [
+  {
+   "slug": "marble-run",
+   "title": "Marble Run Architect",
+   "tagline": "Place ramps, trampolines and bumpers, then drop the marble and let real physics do the rest.",
+   "category": "Motion & Collisions",
+   "tags": [
+    "marble",
+    "ramps",
+    "bounce",
+    "friction",
+    "builder",
+    "puzzle"
+   ],
+   "file": "marble-run.html",
+   "thumb": "mr_card.jpg",
+   "product_id": "gtt1STJN6RuZVP-mOin2WQ==",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/marble-run",
+   "price": "$9",
+   "free": "World 1 free",
+   "date": "2026-12-01"
+  },
+  {
+   "slug": "gravity-slingshot",
+   "title": "Gravity Slingshot",
+   "tagline": "Bend your rocket's path around planets, moons, black holes and twin suns using real gravity.",
+   "category": "Gravity & Orbits",
+   "tags": [
+    "space",
+    "black hole",
+    "orbit",
+    "inverse square",
+    "puzzle"
+   ],
+   "file": "gravity-slingshot.html",
+   "thumb": "gs_card.jpg",
+   "product_id": "fHhbDvBlIRMWl_qJ6foxtQ==",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/gravity-slingshot",
+   "price": "$9",
+   "free": "World 1 + Daily Orbit free",
+   "date": "2026-11-30"
+  }
+ ],
+ "next": null
 }
