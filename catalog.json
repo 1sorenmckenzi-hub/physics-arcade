@@ -1,6 +1,27 @@
 {
  "games": [
   {
+   "slug": "sky-courier",
+   "title": "Sky Courier",
+   "tagline": "Fly a tiny plane across an open archipelago: deliveries, ring trails, races and storms with real lift, drag and thermals.",
+   "category": "Forces & Flight",
+   "tags": [
+    "flight",
+    "lift",
+    "drag",
+    "open world",
+    "racing",
+    "arcade"
+   ],
+   "file": "sky-courier.html",
+   "thumb": "sc_card.jpg",
+   "product_id": "Y7VnBmpZuPDRNcSmpvB3fw==",
+   "buy": "https://sorenmckenzie3.gumroad.com/l/sky-courier",
+   "price": "$9",
+   "free": "6 missions + Daily Trail free",
+   "date": "2026-12-01"
+  },
+  {
    "slug": "marble-run",
    "title": "Marble Run Architect",
    "tagline": "Place ramps, trampolines and bumpers, then drop the marble and let real physics do the rest.",
