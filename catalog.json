@@ -1,0 +1,6 @@
+{
+  "games": [
+    {"slug": "gravity-slingshot", "title": "Gravity Slingshot", "tagline": "Bend your rocket's path around planets, moons, black holes and twin suns using real gravity.", "category": "Gravity & Orbits", "tags": ["space", "black hole", "orbit", "inverse square", "puzzle"], "file": "gravity-slingshot.html", "thumb": "gs_card.jpg", "product_id": "fHhbDvBlIRMWl_qJ6foxtQ==", "buy": "https://sorenmckenzie3.gumroad.com/l/gravity-slingshot", "price": "$9", "free": "World 1 + Daily Orbit free", "date": "2026-11-30"}
+  ],
+  "next": null
+}
